@@ -399,7 +399,7 @@ class _LoginPageState extends State<LoginPage> {
             const Icon(
               Icons.print_rounded,
               size: 80,
-              color: AppColors.primary,
+              color: AppColors.customerPrimary,
             ),
           const SizedBox(height: 12),
           Text(
@@ -407,7 +407,7 @@ class _LoginPageState extends State<LoginPage> {
             textAlign: TextAlign.center,
             style: theme.textTheme.headlineMedium?.copyWith(
               fontWeight: FontWeight.bold,
-              color: _isAdminMode ? AppColors.admin : AppColors.primary,
+              color: _isAdminMode ? AppColors.admin : AppColors.customerPrimary,
             ),
           ),
           const SizedBox(height: 4),
@@ -585,7 +585,7 @@ class _LoginPageState extends State<LoginPage> {
                   child: const Text(
                     'Sign Up',
                     style: TextStyle(
-                      color: AppColors.primary2,
+                      color: AppColors.customerPrimary2,
                       fontWeight: FontWeight.bold,
                     ),
                   ),

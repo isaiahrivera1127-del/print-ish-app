@@ -13,11 +13,11 @@ class AdminDashboard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: AppColors.adminBackground,
       appBar: AppBar(
         title: const Text('Admin Print-ish'),
         centerTitle: true,
-        backgroundColor: Colors.deepOrange,
+        backgroundColor: AppColors.admin,
         foregroundColor: Colors.white,
         actions: [
           StreamBuilder<AuthState>(

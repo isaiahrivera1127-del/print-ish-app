@@ -63,7 +63,7 @@ class _DashboardState extends State<Dashboard> {
     final result = await showModalBottomSheet<Map<String, dynamic>>(
       context: context,
       isScrollControlled: true,
-      backgroundColor: AppColors.background,
+      backgroundColor: AppColors.customerBackground,
       builder: (context) {
         return StatefulBuilder(
           builder: (context, setModalState) {
@@ -106,10 +106,10 @@ class _DashboardState extends State<Dashboard> {
                           ),
                         ),
                         value: tempBrands.contains(brand),
-                        activeColor: AppColors.tertiary,
+                        activeColor: AppColors.customerTertiary,
                         checkColor: AppColors.textBlack,
                         side: const BorderSide(
-                          color: AppColors.quaternary,
+                          color: AppColors.customerQuaternary,
                         ),
                         onChanged: (checked) {
                           setModalState(() {
@@ -131,7 +131,7 @@ class _DashboardState extends State<Dashboard> {
                       style: TextStyle(
                         fontSize: 18,
                         fontWeight: FontWeight.bold,
-                        color: AppColors.secondary,
+                        color: AppColors.customerSecondary,
                       ),
                     ),
 
@@ -144,10 +144,10 @@ class _DashboardState extends State<Dashboard> {
                           ),
                         ),
                         value: tempTypes.contains(type),
-                        activeColor: AppColors.tertiary,
+                        activeColor: AppColors.customerTertiary,
                         checkColor: AppColors.textBlack,
                         side: const BorderSide(
-                          color: AppColors.quaternary,
+                          color: AppColors.customerQuaternary,
                         ),
                         onChanged: (checked) {
                           setModalState(() {
@@ -168,7 +168,7 @@ class _DashboardState extends State<Dashboard> {
                       style: TextStyle(
                         fontSize: 18,
                         fontWeight: FontWeight.bold,
-                        color: AppColors.secondary,
+                        color: AppColors.customerSecondary,
                       ),
                     ),
 
@@ -178,8 +178,8 @@ class _DashboardState extends State<Dashboard> {
                       values: tempPriceRange,
                       min: minPrice,
                       max: sliderMax,
-                      activeColor: AppColors.tertiary,
-                      inactiveColor: AppColors.quaternary,
+                      activeColor: AppColors.customerTertiary,
+                      inactiveColor: AppColors.customerQuaternary,
                       labels: RangeLabels(
                         '\$${tempPriceRange.start.toStringAsFixed(2)}',
                         '\$${tempPriceRange.end.toStringAsFixed(2)}',
@@ -218,7 +218,7 @@ class _DashboardState extends State<Dashboard> {
                           });
                         },
                         style: ElevatedButton.styleFrom(
-                          backgroundColor: AppColors.tertiary,
+                          backgroundColor: AppColors.customerTertiary,
                           foregroundColor: AppColors.textBlack,
                         ),
                         child: const Text('Apply Filters'),
@@ -259,11 +259,11 @@ class _DashboardState extends State<Dashboard> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: AppColors.customerBackground,
       appBar: AppBar(
         title: const Text('Print-ish'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
+        backgroundColor: AppColors.customerPrimary,
         foregroundColor: AppColors.textWhite,
         actions: [
           StreamBuilder<AuthState>(
@@ -324,7 +324,7 @@ class _DashboardState extends State<Dashboard> {
                     showPrinterFilters(allPrinters);
                   },
                   icon: const Icon(Icons.filter_list),
-                  color: AppColors.tertiary,
+                  color: AppColors.customerTertiary,
                   iconSize: 28,
                   tooltip: 'Filter printers',
                 ),
@@ -341,7 +341,7 @@ class _DashboardState extends State<Dashboard> {
                     );
                    },
                   icon: const Icon(Icons.shopping_cart),
-                  color: AppColors.secondary,
+                  color: AppColors.customerSecondary,
                   iconSize: 28,
                   tooltip: 'Shopping cart',
                 ),

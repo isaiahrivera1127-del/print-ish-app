@@ -1,32 +1,23 @@
+
 import 'package:flutter/material.dart';
 
 class AppColors {
-  // Background
-  static const Color background = Color(0xFF9FC0BD);
+  // CUSTOMER COLOR PALETTE
+  static const Color customerBackground = Color(0xFF5D4954);
+  static const Color customerPrimary = Color(0xFFA589D1);
+  static const Color customerPrimary2 = Color(0xFF8963C6);
+  static const Color customerSecondary = Color(0xFFF7D050);
+  static const Color customerTertiary = Color(0xFF02DE99);
+  static const Color customerQuaternary = Color(0xFFABA9C3);
 
-  // Primary
-  static const Color primary = Color(0xFFA589D1);
-
-  // Primary2
-  static const Color primary2 = Color(0xFF8963C6);
-
-  // Secondary
-  static const Color secondary = Color(0xFF000000);
-
-  // Tertiary
-  static const Color tertiary = Color(0xFFFFDE00);
-
-  // Quaternary
-  static const Color quaternary = Color(0xFFABA9C3);
-
-  //error color
-  static const Color error = Color(0xFFF44336);
-
-  // 1st Text Color
-  static const Color textWhite = Colors.white;
-
-  // 2nd Text Color
-  static const Color textBlack = Colors.black;
-
+  // ADMIN COLOR PALETTE
   static const Color admin = Colors.deepOrange;
+  static const Color adminBackground = Color(0xFF3E3430);
+
+  // SHARED COLORS
+  static const Color error = Color(0xFFF44336);
+  static const Color success = Colors.green;
+
+  static const Color textWhite = Colors.white;
+  static const Color textBlack = Colors.black;
 }

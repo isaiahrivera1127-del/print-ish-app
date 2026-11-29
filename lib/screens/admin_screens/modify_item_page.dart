@@ -105,7 +105,7 @@ class _ModifyItemPageState extends State<ModifyItemPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: AppColors.adminBackground,
       appBar: AppBar(
         title: const Text('Modify Items'),
         centerTitle: true,

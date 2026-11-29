@@ -84,7 +84,7 @@ class _AddPrinterPageState extends State<AddPrinterPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: AppColors.customerBackground,
       appBar: AppBar(
         title: const Text('Add Printer'),
         centerTitle: true,
@@ -213,7 +213,7 @@ class _AddPrinterPageState extends State<AddPrinterPage> {
             SwitchListTile(
               title: const Text('Available for purchase'),
               value: isAvailable,
-              activeTrackColor: AppColors.tertiary,
+              activeTrackColor: AppColors.customerTertiary,
               onChanged: (value) {
                 setState(() {
                   isAvailable = value;
@@ -228,7 +228,7 @@ class _AddPrinterPageState extends State<AddPrinterPage> {
               child: ElevatedButton(
                 onPressed: isSaving ? null : _submitPrinter,
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: AppColors.tertiary,
+                  backgroundColor: AppColors.customerTertiary,
                   foregroundColor: AppColors.textBlack,
                   padding: const EdgeInsets.all(AppSpacing.medium),
                 ),
