@@ -20,12 +20,12 @@ class PrinterDetails extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.background,
+      backgroundColor: AppColors.customerBackground,
       appBar: AppBar(
         leading: const AppBackButton(),
         title: const Text('Printer Details'),
         centerTitle: true,
-        backgroundColor: AppColors.primary,
+        backgroundColor: AppColors.customerPrimary,
         foregroundColor: AppColors.textWhite,
       ),
       body: SingleChildScrollView(
@@ -37,7 +37,7 @@ class PrinterDetails extends StatelessWidget {
               child: Icon(
                 Icons.print,
                 size: 120,
-                color: AppColors.quaternary,
+                color: AppColors.customerQuaternary,
               ),
             ),
 
@@ -58,7 +58,7 @@ class PrinterDetails extends StatelessWidget {
               printer.category,
               style: const TextStyle(
                 fontSize: 16,
-                color: AppColors.quaternary,
+                color: AppColors.customerQuaternary,
               ),
             ),
 
@@ -69,7 +69,7 @@ class PrinterDetails extends StatelessWidget {
               style: const TextStyle(
                 fontSize: 26,
                 fontWeight: FontWeight.bold,
-                color: AppColors.secondary,
+                color: AppColors.customerSecondary,
               ),
             ),
 
@@ -133,7 +133,7 @@ class PrinterDetails extends StatelessWidget {
                   },
                 
                 style: ElevatedButton.styleFrom(
-                  backgroundColor: AppColors.tertiary,
+                  backgroundColor: AppColors.customerTertiary,
                   foregroundColor: AppColors.textBlack,
                   padding: const EdgeInsets.all(AppSpacing.medium),
                   shape: RoundedRectangleBorder(
