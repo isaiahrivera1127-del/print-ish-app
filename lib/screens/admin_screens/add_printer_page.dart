@@ -84,7 +84,7 @@ class _AddPrinterPageState extends State<AddPrinterPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.customerBackground,
+      backgroundColor: AppColors.textWhite,
       appBar: AppBar(
         title: const Text('Add Printer'),
         centerTitle: true,
