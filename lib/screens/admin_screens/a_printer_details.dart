@@ -377,7 +377,7 @@ class _AdminPrinterDetailsPageState
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: AppColors.customerBackground,
+      backgroundColor: AppColors.adminBackground,
       appBar: AppBar(
         title: const Text('Edit Printer'),
         centerTitle: true,

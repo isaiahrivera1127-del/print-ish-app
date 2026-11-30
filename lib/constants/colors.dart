@@ -12,7 +12,7 @@ class AppColors {
 
   // ADMIN COLOR PALETTE
   static const Color admin = Colors.deepOrange;
-  static const Color adminBackground = Color(0xFF3E3430);
+  static const Color adminBackground = Color(0xFFFFFFFF);
 
   // SHARED COLORS
   static const Color error = Color(0xFFF44336);
